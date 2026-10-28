@@ -27,9 +27,9 @@ SHマイコンの開発秘話については「[SuperH開発ストーリー](htt
 ## 販売ページ
 ### 電子版
 * [技術書典21](https://techbookfest.org/event/tbf21)
-    * [電子版(PDF&epubのセット)：Open Source Silicon Magazine vol.3 ーはじめの一歩のその先へー～次世代電子工作への第一歩！マイコンチップを自作しよう！（ロジック（デジタル）編）～](https://techbookfest.org/product/) 
+    * [電子版(PDF&epubのセット)：Open Source Silicon Magazine vol.3 ーはじめの一歩のその先へー～次世代電子工作への第一歩！マイコンチップを自作しよう！（ロジック（デジタル）編）～](https://techbookfest.org/product/r3vfaRi837Wxvr9BQWKUtr) 
 * Amazon
-    * [Kindle版：Open Source Silicon Magazine vol.3 ーはじめの一歩のその先へー～次世代電子工作への第一歩！マイコンチップを自作しよう！（ロジック（デジタル）編）～](https://www.amazon.co.jp/dp/)
+    * [Kindle版：Open Source Silicon Magazine vol.3 ーはじめの一歩のその先へー～次世代電子工作への第一歩！マイコンチップを自作しよう！（ロジック（デジタル）編）～](https://www.amazon.co.jp/dp/B0HNTLK1B5)
 * 価格
     * 1500円
 
@@ -81,7 +81,7 @@ EDAツールを始めて利用する方は、こちらからお願いします�
 
 
 ## 表紙など
-- ![TOP](/Vol.3/images/TOP.png)
+- ![TOP](/Vol.3/images/top.png)
 - ![P2](/Vol.3/images/p2.png)
 - ![P3](/Vol.3/images/p3.png)
 - ![P4](/Vol.3/images/p4.png)

@@ -76,37 +76,32 @@ SHマイコンの開発秘話については「[SuperH開発ストーリー](htt
 * 分散並列処理プログラミングの「複雑さの完全解消」
     * 「単一の超巨大なデバイス」として機能するため、「1枚の巨大なプロセッサでデータ並列だけを行う」という非常にシンプルなコード（数行～数十行の設定）で数兆パラメータモデルの学習が可能になる。
 
-前々作の「[Open Source Silicon Magazine Vol.1 ーはじめてのIC設計ー](https://techbookfest.org/product/3W7W1ukgkMrX6ENeBJaaYn)」は無料頒布中！  
-前作の「[Open Source Silicon Magazine vol.2 ーはじめの一歩のその先へー～電気系ものづくりYouTuber イチケン氏降臨！次世代電子工作の第一歩！マイコンチップを自作しよう（アナログ編）～](https://techbookfest.org/product/16QdT05XCLVsRDi1fqX2wy)」は有償頒布中！
-
-みどころに関しては、[電気系ものづくりYouTuber イチケン氏]( https://www.youtube.com/@ICHIKEN1 )に書いていただいた "まえがき" に詰まっておりますので、下記を参照してもらえればと思います！  
-また、イチケンさんが挑戦したオペアンプ「[オペアンプを『半導体回路から自作』してみた【オープンソース半導体】](https://www.youtube.com/watch?v=maJQiwuKzZM)」の解説あります。  
-
-- ![P2](/Vol.3/images/p2.png)
+- ![OSSM_V3_TOP](/Vol.3/images/top.png)
+- ![OSSM_V3_P3](/Vol.3/images/p3.png)
+- ![OSSM_V3_P6](/Vol.3/images/p6.png)
 
 
 #### 販売ページ
 ##### 電子版
 * [技術書典21](https://techbookfest.org/event/tbf21)
-    * [電子版(PDF&epubのセット)：Open Source Silicon Magazine vol.3 ーはじめの一歩のその先へー～次世代電子工作への第一歩！マイコンチップを自作しよう！（ロジック（デジタル）編）～](https://techbookfest.org/product/) 
+    * [電子版(PDF&epubのセット)：Open Source Silicon Magazine vol.3 ーはじめの一歩のその先へー～次世代電子工作への第一歩！マイコンチップを自作しよう！（ロジック（デジタル）編）～](https://techbookfest.org/product/r3vfaRi837Wxvr9BQWKUtr) 
 * Amazon
-    * [Kindle版：Open Source Silicon Magazine vol.3 ーはじめの一歩のその先へー～次世代電子工作への第一歩！マイコンチップを自作しよう！（ロジック（デジタル）編）～](https://www.amazon.co.jp/dp/)
+    * [Kindle版：Open Source Silicon Magazine vol.3 ーはじめの一歩のその先へー～次世代電子工作への第一歩！マイコンチップを自作しよう！（ロジック（デジタル）編）～](https://www.amazon.co.jp/dp/B0HNTLK1B5)
 * 価格
     * 1500円
-
-前々作の[Open Source Silicon Magazine Vol.1 ーはじめてのIC設計ー](https://techbookfest.org/product/3W7W1ukgkMrX6ENeBJaaYn)は無償配布しておりますので、まずはこちらからご覧いただければと思います。
-* [Open Source Silicon Magazine Vol.1 ーはじめてのIC設計ー](https://techbookfest.org/product/3W7W1ukgkMrX6ENeBJaaYn)
-
-アナログ回路に興味のある方は、前作の「[Open Source Silicon Magazine vol.2 ーはじめの一歩のその先へー～電気系ものづくりYouTuber イチケン氏降臨！次世代電子工作の第一歩！マイコンチップを自作しよう（アナログ編）～](https://techbookfest.org/product/16QdT05XCLVsRDi1fqX2wy)」もご覧いただければと思います。
-* [Open Source Silicon Magazine vol.2 ーはじめの一歩のその先へー～電気系ものづくりYouTuber イチケン氏降臨！次世代電子工作の第一歩！マイコンチップを自作しよう（アナログ編）～](https://techbookfest.org/product/16QdT05XCLVsRDi1fqX2wy)
 
 
 #### [Open Source Silicon Magazine Vol.3](/Vol.3/)のサポートサイト
 本書内で出てくる回路図やレイアウトファイルなどのソースコード一式をダウンロードしたり、その使い方を解説したサイトとなります。  
 
-- [回路図やレイアウトファイルなどのサポートサイト](/Vol.3/file/)
-
-
+- [2章：論理設計とSystem Verilog 入門](/Vol.3/files/02/)
+    - [picoCPU](/Vol.3/files/02/picoCPU/)
+- [3章：CPU コアを設計してFPGA に実装して動かそう](/Vol.3/files/03/)
+    - [bfCPU](/Vol.3/files/03/bfCPU/)
+- [4章：bfCPU をTiny Tapeout により実シリコン化しよう](/Vol.3/files/04/)
+    - [ttsky_bfCPU](/Vol.3/files/04/ttsky_bfCPU/)
+- [6章：CPU やGPU はどのようにIC チップになっているのか？](/Vol.3/files/06/)
+    - [1bit-CPU](/Vol.3/files/06/1bit-CPU/)
 
 
 
